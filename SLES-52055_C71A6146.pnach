@@ -1,0 +1,13 @@
+gametitle=Harry Potter and the Philosopher's Stone (Harry Potter e a Pedra Filosofal) - PAL SLES-52055
+
+[Cheats\01 - Recarregar seis barras de vida (600)]
+author=Rafael Campos - Rafiki
+description=Validado no PCSX2: preenche as seis barras usando vida atual e maxima de 600. Pode restaurar a vida continuamente; nao garante imunidade a dano. Baseado nos codigos RAW publicados pelo PSX Data Center.
+patch=1,EE,003949A0,word,44160000
+patch=1,EE,003949A4,word,44160000
+
+[Cheats\02 - Feijoezinhos (9999)]
+author=Rafael Campos - Rafiki
+description=Validado no PCSX2: define os dois campos de feijoezinhos em 9999. Baseado nos codigos RAW publicados pelo PSX Data Center.
+patch=1,EE,0039499A,short,270F
+patch=1,EE,00394998,short,270F
